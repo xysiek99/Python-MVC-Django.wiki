@@ -1,7 +1,11 @@
+## Hello!
 Welcome to the Python-MVC-Django wiki!
 
-* I'm testing output
-* Very curious
-* Good one
 
-[todays_date.txt](https://github.com/xysiek99/Python-MVC-Django/files/10777813/todays_date.txt)
+
+Tutorial is from https://realpython.com/
+
+Some files are modified or functionalities added
+
+Usage of bootstrap instead of simplecss
+
